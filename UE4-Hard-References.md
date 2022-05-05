@@ -5,4 +5,4 @@ Here we will try to explain the issues that we have in UE4 with hard references 
 For that purpose we have a test project that will illustrate us with some cases.
 
 Documentation
-https://forums.unrealengine.com/t/reducing-dependencies-coming-from-datatables/474582
+https://raharuu.github.io/blog/unreal/hardreferences1/
