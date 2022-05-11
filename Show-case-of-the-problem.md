@@ -7,7 +7,7 @@ Inside of the project we have three main folders:
 * Practice: Here we have the example with hard references, and it's the project that we will be working on.
 * Solution: Here we find exactly the same functionality and specifications than in the practice but with the problem of the hard references solved.
 
-[image content folder]
+![image](https://user-images.githubusercontent.com/11159186/167941222-076c8270-7f26-498a-b5cc-14e70eb38565.png)
 
 For that project we had a few specifications that we must to implement:
 * The floor must be random from a pool of textures/materials.
