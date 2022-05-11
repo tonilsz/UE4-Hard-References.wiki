@@ -6,4 +6,7 @@ Here we will try to explain the issues that we have in UE4 with hard references 
 
 For that purpose we have a test project that will illustrate us with some cases.
 
+[What are hard references?](https://github.com/tonilsz/UE4-Hard-References/wiki/UE4-Hard-References)
+
 Documentation https://raharuu.github.io/blog/unreal/hardreferences1/
+
