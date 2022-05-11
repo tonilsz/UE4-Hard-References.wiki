@@ -6,8 +6,9 @@ Here we will try to explain the issues that we have in UE4 with hard references 
 
 For that purpose we have a test project that will illustrate us with some cases.
 
-[* What's a hard reference in UE4](https://github.com/tonilsz/UE4-Hard-References/wiki/What's-a-hard-reference-in-UE4)
-[* Show case of the problem](https://github.com/tonilsz/UE4-Hard-References/wiki/Show-case-of-the-problem)
+Index
+* [What's a hard reference in UE4](https://github.com/tonilsz/UE4-Hard-References/wiki/What's-a-hard-reference-in-UE4)
+* [Show case of the problem](https://github.com/tonilsz/UE4-Hard-References/wiki/Show-case-of-the-problem)
 
 
 
