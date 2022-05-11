@@ -6,6 +6,8 @@ So a part from lights, ambience fog and other assets that unreal adds by default
 * A floor: It's a regular UE4 cube stretched and as soon as it begins play it goes to to a material pool and randomly select one.
 * 4 Walls: For this asset we have we have two objects, the decoration that will show the logo and the base wall that will be painted with the player colour.
 
+[image scene]
+
 If we run the project we can see that every time we do that, the player will be shown in a different colour and a different material for the floor will be applied.
 
  
