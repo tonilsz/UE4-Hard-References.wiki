@@ -7,6 +7,8 @@ Inside of the project we have three main folders:
 * Practice: Here we have the example with hard references, and it's the project that we will be working on.
 * Solution: Here we find exactly the same functionality and specifications than in the practice but with the problem of the hard references solved.
 
+[image content folder]
+
 For that project we had a few specifications that we must to implement:
 * The floor must be random from a pool of textures/materials.
 * We want to use player(chest) logo in our walls.
