@@ -14,8 +14,5 @@ Index
 * [Fix the walls](https://github.com/tonilsz/UE4-Hard-References/wiki/Fix-the-walls)
 * [Project Finished](https://github.com/tonilsz/UE4-Hard-References/wiki/Project-finished)
 
-
-
-
 This tutorial is inspired in [Hard References](https://raharuu.github.io/blog/unreal/hardreferences1/) by Phil in raharudev, special thanks to him.
 
