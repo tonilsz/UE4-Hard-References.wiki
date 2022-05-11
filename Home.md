@@ -9,6 +9,8 @@ For that purpose we have a test project that will illustrate us with some cases.
 Index
 * [What's a hard reference in UE4](https://github.com/tonilsz/UE4-Hard-References/wiki/What's-a-hard-reference-in-UE4)
 * [Show case of the problem](https://github.com/tonilsz/UE4-Hard-References/wiki/Show-case-of-the-problem)
+* [First open](https://github.com/tonilsz/UE4-Hard-References/wiki/First-open)
+
 
 
 This tutorial is inspired in [Hard References](https://raharuu.github.io/blog/unreal/hardreferences1/) by Phil in raharudev, special thanks to him.
