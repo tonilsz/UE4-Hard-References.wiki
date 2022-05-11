@@ -12,7 +12,7 @@ Index
 * [First open](https://github.com/tonilsz/UE4-Hard-References/wiki/First-open)
 * [Fix the floor](https://github.com/tonilsz/UE4-Hard-References/wiki/Fix-the-floor)
 * [Fix the walls](https://github.com/tonilsz/UE4-Hard-References/wiki/Fix-the-walls)
-* [Finishing](https://github.com/tonilsz/UE4-Hard-References/wiki/Fix-the-walls)
+* [Project Finished](https://github.com/tonilsz/UE4-Hard-References/wiki/Project-finished)
 
 
 
