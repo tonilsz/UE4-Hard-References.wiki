@@ -11,5 +11,5 @@ Index
 * [Show case of the problem](https://github.com/tonilsz/UE4-Hard-References/wiki/Show-case-of-the-problem)
 
 
-This tutorial is inspired in [Hard References](https://raharuu.github.io/blog/unreal/hardreferences1/) by Phil in raharudev
+This tutorial is inspired in [Hard References](https://raharuu.github.io/blog/unreal/hardreferences1/) by Phil in raharudev, special thanks to him.
 
