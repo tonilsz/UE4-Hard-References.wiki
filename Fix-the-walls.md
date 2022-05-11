@@ -21,4 +21,5 @@ To finish the fix we need to go to the wall blueprint and remove the cast, we wi
 [image class defaults]
 
 Now if we check the size map of the wall blueprint we can see that the reference of the player controller has disappear, reducing its size drastically. 
+
 [image size map]
